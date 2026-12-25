@@ -1,0 +1,25 @@
+.guide,.reading{margin-block:50px 68px}
+.guide{display:grid;grid-template-columns:2fr 3fr;gap:7%;padding-top:38px;border-top:1px solid #34373a}
+.guide h2,.reading h2{font:italic 700 clamp(30px,3vw,40px)/1.09 Display;letter-spacing:0;display:block;margin:16px 0}
+.guide h2:before,.reading h2:before{content:none}
+.guide h3,.guide summary{font:bold 18px/1.4 Inter;margin:0}
+.guide h3 span{color:var(--green);font-size:12px;padding-right:12px}
+.guide p,.reading p{font:400 15px/1.78 Inter;color:#bfc2cd;margin:9px 0 25px}
+.guide .example{padding:16px 18px;background:#191b20;border-left:3px solid var(--green);border-radius:0 8px 8px 0}
+.guide a,.reading>a:not(.btn){color:var(--green);font-weight:700}
+.guide details{border-top:1px solid #35363c;padding-top:20px}
+.guide summary{height:auto;font-size:16px;white-space:normal}
+.guide summary:after{content:'+';color:var(--green);margin-left:auto}
+.guide details[open] summary:after{content:'−'}
+.reading{max-width:780px}
+.reading h1{margin:22px 0 32px;font:italic 700 clamp(42px,6vw,62px)/1 Display}
+.reading h2{font-size:26px;margin-top:30px}
+.toolLinks{border-top:1px solid #34363e;display:flex;flex-wrap:wrap;gap:14px;margin-top:34px;padding-top:26px}
+.toolLinks a{font-size:13px;color:var(--green)}
+#report{background:#191a20;padding:20px;border-radius:10px}
+#report output{display:block;margin-top:10px}
+#cards .info p{overflow-wrap:anywhere}
+@media(max-width:760px){.guide{grid-template-columns:1fr;gap:32px;margin-block:28px 48px}.guide h3{font-size:17px}.guide p,.reading p{font-size:14px}.policyLinks{gap:10px}.bar #wallet{padding:7px 9px}}
+.bar .loginTab,footer .loginTab{color:var(--green);white-space:nowrap}
+@media(max-width:1050px){.bar{flex-wrap:wrap;height:auto;padding-top:12px;gap:8px}.bar nav{order:4;width:100%;height:42px;justify-content:space-around;gap:6px}}
+@media(max-width:480px){.bar nav a,.bar nav summary{font-size:12px}.reading .primary{font-size:14px;white-space:normal}}
